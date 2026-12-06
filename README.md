@@ -14,7 +14,7 @@ I'm an aspiring **QA Automation Engineer** focused on building clean, reliable, 
 * **Tools & OS:** VS Code, Alacritty, Linux (Arch) / Windows
 
 ### 📌 Featured Projects
-* 🎭 **[practicesoftwaretesting](https://github.com/Ad4mB3/practicesoftwaretesting)**  
+* 🎭 **[practice_software_testing](https://github.com/Ad4mB3/practice_software_testing)**  
   *Hybrid automation framework combining Playwright UI tests (POM), REST API JWT token injection, direct SQL persistence checks in MariaDB (Docker), and CI/CD pipelines.*
 * 🧪 **[sauce-demo-playwright-automation](https://github.com/Ad4mB3/sauce-demo-playwright-automation)**  
   *Automated E2E testing framework for Swag Labs (SauceDemo) built with Python, Playwright, and pytest utilizing Page Object Model, dynamic locators, and test parametrizations.*
